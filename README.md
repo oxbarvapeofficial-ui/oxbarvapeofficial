@@ -1,6 +1,6 @@
 # Strawberry Shortcake – Oxbar Ice-Nic Control 35K Disposable
 
-The **Strawberry Shortcake – Oxbar Ice-Nic Control 35K Disposable** brings together sweet strawberry flavor, creamy dessert notes, and a bakery-inspired shortcake character in a convenient disposable format. Designed for adult nicotine consumers, this Oxbar 35K option is aimed at users who enjoy rich dessert flavors with a fruity twist and a refreshing finish.
+The **<a href="https://oxbarvapeofficial.com/product/strawberry-shortcake-oxbar-ice-nic-control-35k-disposable/">Strawberry Shortcake Oxbar 35K vape</a>** brings together sweet strawberry flavor, creamy dessert notes, and a bakery-inspired shortcake character in a convenient disposable format. Designed for adult nicotine consumers, this Oxbar 35K option is aimed at users who enjoy rich dessert flavors with a fruity twist and a refreshing finish.
 
 With its advertised high puff capacity and Ice-Nic Control features, the **Strawberry Shortcake Oxbar 35K** offers a dessert-inspired alternative to straightforward fruit, mint, and candy flavors.
 
